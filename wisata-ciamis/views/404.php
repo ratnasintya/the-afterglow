@@ -1,0 +1,1 @@
+<section class="wrap"><h1>Wisata tidak ditemukan</h1><p><a href="index.php">Kembali ke daftar wisata</a></p></section>
